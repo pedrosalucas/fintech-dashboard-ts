@@ -3,6 +3,7 @@ import { DataContext } from '../context/DataContext';
 
 const Resume = () => {
   const { data } = React.useContext(DataContext);
+
   return (
     <section>
       <div className='resumo flex mb'>
@@ -39,7 +40,7 @@ const Resume = () => {
           </span>
         </div>
       </div>
-      <div className='Box'>Gráficos</div>
+      <div className='box mb'>Gráficos</div>
     </section>
   )
 }
