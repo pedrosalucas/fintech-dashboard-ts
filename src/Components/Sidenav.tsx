@@ -6,6 +6,7 @@ import sair from '../assets/sair.svg';
 import contato from '../assets/contato.svg';
 import webhooks from '../assets/resumo.svg';
 import configuracoes from '../assets/configuracoes.svg';
+import { NavLink } from 'react-router-dom';
 
 
 
@@ -17,27 +18,39 @@ const Sidenav
       <FintechSVG title='Fintech Logo' />
       <ul>
         <li>
-          <img src={resumo} alt='Resumo' />
-          <a href=''>Resumo</a>
+          <span>
+            <img src={resumo} alt='Resumo' />
+          </span>
+          <NavLink to= '/'>Resumo</NavLink>
         </li>
         <li>
-          <img src={vendas} alt='Vendas' />
-          <a href=''>Vendas</a>
+          <span>
+            <img src={vendas} alt='Vendas' />
+          </span>
+          <NavLink to='/vendas'>Vendas</NavLink>
         </li>
         <li>
-          <img src={webhooks} alt='Webhooks' />
+          <span>
+            <img src={webhooks} alt='Webhooks' />
+          </span>
           <a href=''>Webhooks</a>
         </li>
         <li>
-          <img src={configuracoes} alt='Configurações' />
+          <span>
+            <img src={configuracoes} alt='Configurações' />
+          </span>
           <a href=''>Configurações</a>
         </li>
         <li>
-          <img src={contato} alt='Contato' />
+          <span>
+            <img src={contato} alt='Contato' />
+          </span>
           <a href=''>Contato</a>
         </li>
         <li>
-          <img src={sair} alt='Sair' />
+          <span>
+            <img src={sair} alt='Sair' />
+          </span>
           <a href=''>Sair</a>
         </li>
       </ul>

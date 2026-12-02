@@ -1,9 +1,24 @@
 import React from 'react'
 import DateRange from './DateRange'
 import Meses from './Meses'
+import { useLocation } from 'react-router-dom';
 
 const Header = () => {
   const [title, setTitle] = React.useState<string>('Resumo');
+  const location = useLocation();
+
+  React.useEffect(() => {
+    if (location.pathname === '/') {
+      setTitle('Resumo');
+      document.title= 'Fintech - Resumo';
+    } else if (location.pathname === '/vendas') {
+      setTitle('Vendas');
+      document.title= 'Fintech - Vendas';
+    } else if (location.pathname.startsWith('/vendas/')) {
+      setTitle('Venda');
+      document.title= 'Fintech - Venda';
+    }
+  }, [location]);
 
   return (
     <header className='mb'>
