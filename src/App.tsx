@@ -3,6 +3,7 @@ import './Style.css'
 import Sidenav from './Components/Sidenav'
 import Resume from './Pages/Resume'
 import Header from './Components/Header'
+import Vendas from './Pages/Vendas'
 import { DataContextProvider } from './context/DataContext'
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
         <main>
           <Header />
           <Resume />
+          <Vendas />
         </main>
       </div>
     </DataContextProvider>

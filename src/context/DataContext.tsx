@@ -11,7 +11,7 @@ type TDataContext = {
     setFinal: React.Dispatch<React.SetStateAction<string>>;
 };
 
-type TVenda = {
+export type TVenda = {
     id: string;
     nome: string;
     preco: number;
