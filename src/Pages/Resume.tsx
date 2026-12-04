@@ -1,5 +1,6 @@
-import React from 'react'
+import React from 'react';
 import { DataContext } from '../context/DataContext';
+import GraficoVendas from '../Components/GraficoVendas';
 
 const Resume = () => {
   const { data } = React.useContext(DataContext);
@@ -40,9 +41,12 @@ const Resume = () => {
           </span>
         </div>
       </div>
-      <div className='box mb'>Gráficos</div>
+      {
+        data &&
+        <GraficoVendas data={data} />
+      }
     </section>
   )
 }
 
-export default Resume
+export default Resume;
